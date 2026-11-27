@@ -22,6 +22,17 @@
       "defaultZoom": 10.0,
       "hash": "2c6a7a0496cda360fba4b6a0dae66ac02943fd03cbc7fdd0626b47ece9bb3b75",
       "size": 1836
+    },
+    "kerkyra": {
+      "name": "Κέρκυρα",
+      "englishName": "Corfu",
+      "center": [
+        39.62441,
+        19.92016
+      ],
+      "defaultZoom": 10.0,
+      "hash": "7948932e94ef0639cffe3eb34e2543d46938c6ae98e622397ed30c81e01537c2",
+      "size": 50064
     }
   }
 }
